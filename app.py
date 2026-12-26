@@ -23,7 +23,7 @@ themes = ["data analytics", "data science", "data engineering", "python", "stati
 
 def generate_puzzle(theme):
     response = client.chat.completions.create(
-        model="nvidia/nemotron-3-ultra-550b-a55b:free",
+        model="nvidia/nemotron-3.5-super-vl:free",
         messages=[
             {
                 "role": "system",
